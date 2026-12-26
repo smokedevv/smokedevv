@@ -1,57 +1,146 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="smokedev1" src="./assets/header-dark.svg" width="100%" />
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="smokedev1" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
+</div>
 
-Developer from Ukraine. I write Linux desktop utilities, Minecraft Fabric 1.21.1 mods & ports, and web/backend projects. Day-to-day workflow heavily uses terminal AI agents (**Codex CLI**, **Antigravity CLI**).
+<br />
 
----
+<div align="center">
+  <p>
+    Developer from Ukraine. Linux desktop apps, Minecraft Fabric 1.21.1 mods &amp; ports, web/backend.
+    <br />
+    Daily workflow powered by terminal AI tools: <strong>Codex CLI</strong> &amp; <strong>Antigravity CLI</strong>.
+  </p>
 
-### Projects
+  <p>
+    <a href="https://github.com/smokedevv?tab=repositories">
+      <img src="https://img.shields.io/badge/GitHub-smokedevv-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
+    </a>
+    <img src="https://img.shields.io/badge/Codex_CLI-0F172A?style=for-the-badge&logo=openai&logoColor=38BDF8" alt="Codex CLI" />
+    <img src="https://img.shields.io/badge/Antigravity_CLI-0F172A?style=for-the-badge&logo=googlegemini&logoColor=818CF8" alt="Antigravity CLI" />
+    <img src="https://img.shields.io/badge/Ukraine-0F172A?style=for-the-badge&labelColor=0057B7&color=FFD700" alt="Ukraine" />
+  </p>
+</div>
 
-| Repository | Description | Stack |
-| :--- | :--- | :--- |
-| [**pebble**](https://github.com/smokedevv/pebble) | Lightweight Linux care center for beginners | `Rust` `GTK4` `Linux` |
-| [**Endless-Paintings**](https://github.com/smokedevv/Endless-Paintings) | In-game pixel-art Paint Studio, 3D frames, private easels, and Admin Gallery | `Java` `Fabric 1.21.1` |
-| [**Steam-n-Rails-Fabric-1.21.1**](https://github.com/smokedevv/Steam-n-Rails-Fabric-1.21.1) | Unofficial Create: Steam 'n' Rails port for Fabric 1.21.1 | `Java` `Fabric 1.21.1` |
-| [**etched-fabricated**](https://github.com/smokedevv/etched-fabricated) | Unofficial Fabric 1.21.1 port of Etched | `Java` `Fabric 1.21.1` |
-| [**copycats**](https://github.com/smokedevv/copycats) | Fabric 1.21.1 port of Create: Copycats+ | `Java` `Fabric 1.21.1` |
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</div>
 
----
+<h3 align="center">Projects</h3>
 
-### Languages & Tools
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>
+        <a href="https://github.com/smokedevv/pebble">pebble</a>
+      </h4>
+      <p>Lightweight <strong>Rust + GTK4</strong> Linux care center for beginners.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-1E293B?style=flat-square&logo=rust&logoColor=F97316" alt="Rust" />
+        <img src="https://img.shields.io/badge/GTK4-1E293B?style=flat-square&logo=gtk&logoColor=38BDF8" alt="GTK4" />
+        <img src="https://img.shields.io/badge/Linux-1E293B?style=flat-square&logo=linux&logoColor=E2E8F0" alt="Linux" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>
+        <a href="https://github.com/smokedevv/Endless-Paintings">Endless-Paintings</a>
+      </h4>
+      <p>In-game pixel-art Paint Studio, 3D baroque picture frames, private easels, and Admin Gallery for Minecraft 1.21.1.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java-1E293B?style=flat-square&logo=openjdk&logoColor=F97316" alt="Java" />
+        <img src="https://img.shields.io/badge/Fabric%201.21.1-1E293B?style=flat-square&logoColor=E2E8F0" alt="Fabric 1.21.1" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>
+        <a href="https://github.com/smokedevv/Steam-n-Rails-Fabric-1.21.1">Steam-n-Rails-Fabric-1.21.1</a>
+      </h4>
+      <p>Unofficial <strong>Create: Steam 'n' Rails</strong> port for Minecraft Fabric 1.21.1.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java-1E293B?style=flat-square&logo=openjdk&logoColor=F97316" alt="Java" />
+        <img src="https://img.shields.io/badge/Create%20Mod-1E293B?style=flat-square&logoColor=38BDF8" alt="Create" />
+        <img src="https://img.shields.io/badge/Fabric%201.21.1-1E293B?style=flat-square&logoColor=E2E8F0" alt="Fabric 1.21.1" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>
+        <a href="https://github.com/smokedevv/etched-fabricated">etched-fabricated</a>
+      </h4>
+      <p>Unofficial <strong>Fabric 1.21.1</strong> port of Etched — custom music discs, album covers, and jukebox automation.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java-1E293B?style=flat-square&logo=openjdk&logoColor=F97316" alt="Java" />
+        <img src="https://img.shields.io/badge/Fabric%201.21.1-1E293B?style=flat-square&logoColor=E2E8F0" alt="Fabric 1.21.1" />
+      </p>
+    </td>
+  </tr>
+</table>
 
-**Languages**
+<p align="center">
+  <sub>Also maintaining <a href="https://github.com/smokedevv/copycats"><strong>copycats</strong></a> — Fabric 1.21.1 port of Create: Copycats+.</sub>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,java,cpp,ts,js,py,html,css,bash&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,java,cpp,ts,js,py,html,css,bash&theme=light" />
-  <img alt="Rust, Java, C++, TypeScript, JavaScript, Python, HTML, CSS, Bash" src="https://skillicons.dev/icons?i=rust,java,cpp,ts,js,py,html,css,bash&theme=dark" />
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</div>
 
-**Systems & Tooling**
+<h3 align="center">Tech Stack &amp; Tools</h3>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gtk,nodejs,linux,bsd,docker,postgres,gradle,git&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gtk,nodejs,linux,bsd,docker,postgres,gradle,git&theme=light" />
-  <img alt="GTK4, Node.js, Linux, FreeBSD, Docker, PostgreSQL, Gradle, Git" src="https://skillicons.dev/icons?i=gtk,nodejs,linux,bsd,docker,postgres,gradle,git&theme=dark" />
-</picture>
+<div align="center">
+  <p><strong>Languages</strong></p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cjava%2Ccpp%2Cts%2Cjs%2Cpy%2Chtml%2Ccss%2Cbash&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Cjava%2Ccpp%2Cts%2Cjs%2Cpy%2Chtml%2Ccss%2Cbash&theme=light" />
+    <img alt="Rust, Java, C++, TypeScript, JavaScript, Python, HTML, CSS, Bash" src="https://skillicons.dev/icons?i=rust%2Cjava%2Ccpp%2Cts%2Cjs%2Cpy%2Chtml%2Ccss%2Cbash&theme=dark" />
+  </picture>
 
-**AI CLI Workflow**
+  <br /><br />
 
-<img src="https://img.shields.io/badge/Codex_CLI-161B22?style=flat-square&logo=openai&logoColor=E6EDF3" alt="Codex CLI" /> <img src="https://img.shields.io/badge/Antigravity_CLI-161B22?style=flat-square&logo=googlegemini&logoColor=E6EDF3" alt="Antigravity CLI" />
+  <p><strong>Systems &amp; Tooling</strong></p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gtk%2Cnodejs%2Clinux%2Cbsd%2Cdocker%2Cpostgres%2Cgradle%2Cgit&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gtk%2Cnodejs%2Clinux%2Cbsd%2Cdocker%2Cpostgres%2Cgradle%2Cgit&theme=light" />
+    <img alt="GTK4, Node.js, Linux, FreeBSD, Docker, PostgreSQL, Gradle, Git" src="https://skillicons.dev/icons?i=gtk%2Cnodejs%2Clinux%2Cbsd%2Cdocker%2Cpostgres%2Cgradle%2Cgit&theme=dark" />
+  </picture>
 
----
+  <br /><br />
 
-### Activity
+  <p><strong>AI CLI Workflow</strong></p>
+  <img src="https://img.shields.io/badge/Codex_CLI-0F172A?style=for-the-badge&logo=openai&logoColor=38BDF8" alt="Codex CLI" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Antigravity_CLI-0F172A?style=for-the-badge&logo=googlegemini&logoColor=818CF8" alt="Antigravity CLI" />
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<h3 align="center">Activity</h3>
 
 <div align="center">
   <a href="https://git.io/streak-stats">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=smokedevv&hide_border=true&background=0D1117&ring=8B949E&fire=E6EDF3&currStreakLabel=E6EDF3&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681&stroke=21262D" />
-      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=smokedevv&hide_border=true&background=FFFFFF&ring=57606A&fire=1F2328&currStreakLabel=1F2328&sideLabels=57606A&currStreakNum=1F2328&sideNums=1F2328&dates=6E7781&stroke=D0D7DE" />
-      <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=smokedevv&hide_border=true&background=0D1117&ring=8B949E&fire=E6EDF3&currStreakLabel=E6EDF3&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681&stroke=21262D" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=smokedevv&hide_border=true&background=0D1117&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8&stroke=1E293B" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=smokedevv&hide_border=true&background=FFFFFF&ring=0284C7&fire=EA580C&currStreakLabel=0284C7&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B&stroke=CBD5E1" />
+      <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=smokedevv&hide_border=true&background=0D1117&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8&stroke=1E293B" />
     </picture>
   </a>
 
@@ -61,5 +150,15 @@ Developer from Ukraine. I write Linux desktop utilities, Minecraft Fabric 1.21.1
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/smokedevv/smokedevv/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/smokedevv/smokedevv/output/github-contribution-grid-snake.svg" />
     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/smokedevv/smokedevv/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="smokedev1 footer" src="./assets/footer-dark.svg" width="100%" />
   </picture>
 </div>

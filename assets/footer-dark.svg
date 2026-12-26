@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 84" width="850" height="84" fill="none">
+  <defs>
+    <linearGradient id="fbg-d" x1="0" y1="0" x2="850" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="fwave-d" x1="0" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0.14"/>
+    </linearGradient>
+    <clipPath id="fclip-d">
+      <rect x="1" y="1" width="848" height="82" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+  <g clip-path="url(#fclip-d)">
+    <rect x="1" y="1" width="848" height="82" rx="14" fill="url(#fbg-d)"/>
+    <path d="M0 54 Q212 24 425 50 T850 42 L850 84 L0 84 Z" fill="url(#fwave-d)"/>
+    <path d="M0 64 Q220 44 440 62 T850 56 L850 84 L0 84 Z" fill="#38BDF8" fill-opacity="0.08"/>
+    <text x="425" y="45" text-anchor="middle" class="mono" font-size="12.5" fill="#94A3B8">smokedev1 &#183; @smokedevv &#183; Ukraine</text>
+  </g>
+  <rect x="1" y="1" width="848" height="82" rx="14" stroke="#1E293B" stroke-width="1"/>
+</svg>
